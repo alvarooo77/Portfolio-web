@@ -1,0 +1,21 @@
+body{
+    background-color: rgb(188, 215, 252);
+}
+
+body{
+    text-align: center;
+    margin-top: 50px;
+}
+
+table{
+    width: 75%;
+    margin: 50px auto;
+    border-collapse: collapse;
+    box-shadow: 0 0 20px rgba(0,0,0,0.2);
+}
+
+th, td {
+    padding: 12px 20px;
+    
+    text-align: center;
+}
